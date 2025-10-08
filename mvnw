@@ -105,6 +105,8 @@ trim() {
   printf "%s" "${1}" | tr -d '[:space:]'
 }
 
+
+#holaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 # parse distributionUrl and optional distributionSha256Sum, requires .mvn/wrapper/maven-wrapper.properties
 while IFS="=" read -r key value; do
   case "${key-}" in
